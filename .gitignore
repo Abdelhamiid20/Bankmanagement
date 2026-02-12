@@ -1,0 +1,6 @@
+out/
+*.class
+receipts/Receipt_*.pdf
+.settings/
+.classpath
+.project
